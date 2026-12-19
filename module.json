@@ -1,0 +1,32 @@
+{
+  "id": "daggerheart-auto-hope",
+  "title": "Daggerheart — Автоматическая Надежда",
+  "description": "Автоматически включает штатное начисление Надежды при бросках с Надеждой и критических успехах в Foundryborne Daggerheart.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "ChatGPT"
+    }
+  ],
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "daggerheart",
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.0.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "url": "https://github.com/Easytocraft/Daggerheart--automatic-hope",
+  "manifest": "https://raw.githubusercontent.com/Easytocraft/Daggerheart--automatic-hope/main/module.json",
+  "download": "https://github.com/Easytocraft/Daggerheart--automatic-hope/releases/latest/download/daggerheart-auto-hope.zip"
+}
